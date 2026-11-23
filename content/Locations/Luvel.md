@@ -1,6 +1,6 @@
-- **Overview:** A vast coastal-desert region famous for commerce and its control of Balchur Pass, the great water route through the central mountains. Luvel is industrious, practical, and politically neutral.
+**Overview:** A vast coastal-desert region famous for commerce and its control of Balchur Pass, the great water route through the central mountains. Luvel is industrious, practical, and politically neutral.
 
-- **Starting Location:** The adventure begins here in Luvel.
+**Starting Location:** The adventure begins here in Luvel.
 
 > [!warning] The Red Lung Outbreak
 > The Curlew Dunes Memory Gardens are rapidly expanding to accommodate the rising death toll. The contagious respiratory illness has overwhelmed local healing resources, driving significant growth in the forbidden worship of Velshara.
@@ -11,7 +11,7 @@
     
     - **The Shallows:** The poorest district in Luvel near low-lying waterfront areas, historically prone to flooding and sewage problems. You can find the *Broken Shillelagh* here, operated by [[NPCs/Caldeer|Caldeer]], and that's where [[PCs/Thresher|Thresher]] lives.
     
-    - **The Crossways:** The market and commercial district featuring the massive Sunmarket shopping center in the middle. Most merchants live here. [[NPCs/Belinda Potts|Belinda Potts]] lives here, and [[The Brasswright Guild|The Brasswright Guild]] is also located here, where [[NPCs/Professor Marchenko|Professor Marchenko]] resides. Notable businesses include *The Gilded Rose* (an upscale brothel/lounge featuring pink stained-glass windows and a gilded rose metal sign) and *Antiques and Curiosities* (a weathered two-story antique shop sandwiched between a cobbler and a bookbinder).
+    - **The Crossways:** The market and commercial district featuring the massive Sunmarket shopping center in the middle. Most merchants live here. [[NPCs/Belinda Potts|Belinda Potts]] lives here, and [[The Brasswright Guild|The Brasswright Guild]] is also located here, where [[NPCs/Professor Marchenko|Professor Marchenko]] resides. Notable businesses include *The Gilded Rose* (an upscale brothel/lounge featuring pink stained-glass windows and a gilded rose metal sign) and *Antiques and Curiosities* (a weathered two-story antique shop sandwiched between a cobbler and a bookbinder). ^gilded-rose
     
     - **The Heights**: Where wealthy residents and influential families live.
     
