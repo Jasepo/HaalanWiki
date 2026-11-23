@@ -5,19 +5,19 @@
 > [!warning] The Red Lung Outbreak
 > The Curlew Dunes Memory Gardens are rapidly expanding to accommodate the rising death toll. The contagious respiratory illness has overwhelmed local healing resources, driving significant growth in the forbidden worship of Velshara.
 
-- **Key Districts:**
+#### **Key Districts:**
 
-    - **The Dustward:** Originally the portion of Luvel facing the open desert; poorer construction and blowing sand made it undesirable. Now synonymous with the city's poor quarter (the working-class neighborhoods, workshops, and modest businesses).
+- **The Dustward:** Originally the portion of Luvel facing the open desert; poorer construction and blowing sand made it undesirable. Now synonymous with the city's poor quarter (the working-class neighborhoods, workshops, and modest businesses).
     
-    - **The Shallows:** The poorest district in Luvel near low-lying waterfront areas, historically prone to flooding and sewage problems. You can find the *Broken Shillelagh* here, operated by [[NPCs/Caldeer|Caldeer]], and that's where [[PCs/Thresher|Thresher]] lives.
+- **The Shallows:** The poorest district in Luvel near low-lying waterfront areas, historically prone to flooding and sewage problems. You can find the *Broken Shillelagh* here, operated by [[NPCs/Caldeer|Caldeer]], and that's where [[PCs/Thresher|Thresher]] lives.
     
-    - **The Crossways:** The market and commercial district featuring the massive Sunmarket shopping center in the middle. Most merchants live here. [[NPCs/Belinda Potts|Belinda Potts]] lives here, and [[The Brasswright Guild|The Brasswright Guild]] is also located here, where [[NPCs/Professor Marchenko|Professor Marchenko]] resides. Notable businesses include *The Gilded Rose* (an upscale brothel/lounge featuring pink stained-glass windows and a gilded rose metal sign) and *Antiques and Curiosities* (a weathered two-story antique shop sandwiched between a cobbler and a bookbinder). ^gilded-rose
+- **The Crossways:** The market and commercial district featuring the massive Sunmarket shopping center in the middle. Most merchants live here. [[NPCs/Belinda Potts|Belinda Potts]] lives here, and [[The Brasswright Guild|The Brasswright Guild]] is also located here, where [[NPCs/Professor Marchenko|Professor Marchenko]] resides. Notable businesses include *The Gilded Rose* (an upscale brothel/lounge featuring pink stained-glass windows and a gilded rose metal sign) and *Antiques and Curiosities* (a weathered two-story antique shop sandwiched between a cobbler and a bookbinder). ^gilded-rose
     
-    - **The Heights**: Where wealthy residents and influential families live.
+- **The Heights**: Where wealthy residents and influential families live.
     
-    - **The Stonewall**: The ordinary residential neighborhoods.
+- **The Stonewall**: The ordinary residential neighborhoods.
     
-    - **The Light Ward**: The government offices, ports, civic institutions, and educational facilities. It is home to _The House of the Open Pages_, a modest three-story building marked by blue doors painted with an open book and rising sun. The building features ivy, window flower boxes, a courtyard (with a persistent pigeon problem), a public library, and dormitory cots.
+- **The Light Ward**: The government offices, ports, civic institutions, and educational facilities. It is home to _The House of the Open Pages_, a modest three-story building marked by blue doors painted with an open book and rising sun. The building features ivy, window flower boxes, a courtyard (with a persistent pigeon problem), a public library, and dormitory cots.
 
 **Balchur Pass:** Major geographic mountain water route controlled by Luvel.
 
