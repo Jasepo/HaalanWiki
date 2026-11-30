@@ -59,7 +59,7 @@ The six crowns that became one:
 *   **[[Mount Kazan]]** — Snow-capped southern peaks, gate to the Umberdeep.
 *   **[[Shaulding Woods]]** — Grasslands, beastfolk, and roaming undead.
 *   **[[Silent Hollow]]** — A wood of maddening silence, home to a hag.
-*   **[[Silent Hollow#The Deep End|The Deep End]] — A watery abyss southwest of Silent Hollow.
+*   **[[Silent Hollow#The Deep End|The Deep End]]** — A watery abyss southwest of Silent Hollow.
 *   **[[Dread Barrens]]** — Scorched ruins, giant bugs, and surface bulettes.
 
 ---
