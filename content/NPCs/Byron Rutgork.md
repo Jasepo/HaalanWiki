@@ -1,0 +1,1 @@
+**Overview:** He is the battle-scarred twin brother of [[Belinda Potts]]. He lives in [[Luvel]] and is present at the funeral of [[Valdemar Potts]] at [[Luvel|Curlew Dunes Memory Gardens]], supporting his sister.

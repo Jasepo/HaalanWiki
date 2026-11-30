@@ -1,0 +1,1 @@
+**Overview:** Operator of the _Broken Shillelagh_ bar, located in the [[Luvel|Shallows]] (port district) of [[Luvel]]. Landlord, fence (middleman who knowingly buys stolen goods and resells them for profit), and associate of [[Thresher]].
