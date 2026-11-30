@@ -10,7 +10,7 @@
 
 - **The Dustward:** Originally the portion of Luvel facing the open desert; poorer construction and blowing sand made it undesirable. Now synonymous with the city's poor quarter (the working-class neighborhoods, workshops, and modest businesses).
     
-- **The Shallows:** The poorest district in Luvel near low-lying waterfront areas, historically prone to flooding and sewage problems. You can find the *Broken Shillelagh* here, operated by [[Caldeer]], and that's where [[Thresher]] lives.
+- **The Shallows:** The poorest district in Luvel near low-lying waterfront areas, historically prone to flooding and sewage problems. The *Broken Shillelagh*, operated by [[Caldeer]] and home to [[Thresher]], is located here.
     
 - **The Crossways:** The market and commercial district featuring the massive Sunmarket shopping center in the middle. Most merchants live here. [[Belinda Potts]] lives here, and [[The Brasswright Guild]] is also located here, where [[Professor Marchenko]] resides. Notable businesses include *The Gilded Rose* (an upscale brothel/lounge featuring pink stained-glass windows and a gilded rose metal sign) and *Antiques and Curiosities* (a weathered two-story antique shop sandwiched between a cobbler and a bookbinder). ^gilded-rose
     
@@ -32,15 +32,15 @@
     
 - **The Black Kettle:** A popular coffeehouse and community hub established by [[2026-11-06#^npc-blackbrew|Garrick Blackbrew]]; specializes in triple-shot espressos, cold brews, and imported teas.
     
-- **Bramblewick’s Basket:** An outdoor produce stall run by the elderly forest gnome [[2026-11-06#^npc-bramblewick|Nessa Bramblewick]]; stocks fresh regional produce and snowberries.
+- **Bramblewick’s Basket:** An outdoor produce stall run by the elderly forest gnome [[2026-11-06#^npc-bramblewick|Nessa Bramblewick]]; stocks fresh regional produce and snow berries.
     
 - **Butterbarrel’s Best:** A dairy and livestock stall managed by a hill dwarf, [[2026-11-06#^npc-dorrin|Dorrin]]; sells goat milk, assorted artisan cheeses, and features "award-winning" show goats (e.g., Malek and Eddie).
     
-- ***Just Mentioned:*** The Gilded Quill (bookstore/cartography shop run by Eldrin Vale), Butcher’s Block (meats run by Grand Amaro), and Root & Remedy (herbalist run by Eliswyn Mosswhipper).
+- ***Notable Mentions:*** The Gilded Quill (bookstore/cartography shop run by Eldrin Vale), Butcher’s Block (meats run by Grand Amaro), and Root & Remedy (herbalist run by Eliswyn Mosswhipper).
 
 #### Economy & Exports
 
-- **Major Exports:** Alcohol (rum, tequila, vodka), weapons, spices (dried peppers, cumin, coriander), ceramics, and pottery. Trade is primarily conducted with [[Izedel]] and [[Regalla]] via established seafaring routes.
+- **Major Exports:** Alcohol (rum, tequila, vodka), weapons, spices (dried peppers, cumin, cilantro), ceramics, and pottery. Trade is primarily conducted with [[Izedel]] and [[Regalla]] via established seafaring routes.
 - **Political Stance:** Politically neutral, maintaining that [[Haalan]] is most prosperous when trade and regional stability are preserved.
 - **Geographic Control:** Controls the **Balchur Pass**, a critical mountain water route opening, serving as a primary transit lane across the continental split.
 

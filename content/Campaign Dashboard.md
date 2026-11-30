@@ -1,11 +1,12 @@
-> [!info]- Quick Reference
+> [!info]- Quick Reference  
+>  
 > **Current Date:** Varday, the 8th of Vigus, 275 A.W. (middle of the night)
 > **Current Location:** [[Luvel]]
 > **Party Status:** Robbing [[Luvel|Antiques and Curiosities]].
 
 # Active Quests
 
-1. [ ] **The Royal Courier’s Parcel**: A dying royal courier from [[Borgan]] collapsed from [[Red Lung]] in the [[Luvel#The Sunmarket|Sunmarket]] and entrusted a sealed parcel to the party. He pleaded with his dying breath: "Don't let them take it... you must find [[Mistress Veyra]]." The package contains an ancient mechanical silver coin with six interlocking circles, a cryptic parchment ("The throne remembers what the crown has forgotten"), and a letter addressed to "[[Mistress Veyra]]" from the King, demanding discreet authentication before the next full moon while forbidding contact with the [[Grand Arcanum]] or Royal Court. Royal Guards in crimson and gold are scouring the city for it.
+1. [ ] **The Royal Courier’s Parcel**: A dying royal courier from [[Borgan]] collapsed from the [[Red Lung]] in the [[Luvel#The Sunmarket|Sunmarket]] and entrusted a sealed parcel to the party. He pleaded with his dying breath: "Don't let them take it... you must find [[Mistress Veyra]]." The package contains an ancient mechanical silver coin with six interlocking circles, a cryptic parchment ("The throne remembers what the crown has forgotten"), and a letter addressed to "[[Mistress Veyra]]" from the King, demanding discreet authentication before the next full moon while forbidding contact with the [[Grand Arcanum]] or Royal Court. Royal Guards in crimson and gold are scouring the city for it.
 
 - **Current Leads on "Mistress Veyra":**
     
