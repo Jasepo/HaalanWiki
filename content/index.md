@@ -59,7 +59,7 @@ The six crowns that became one:
 *   **[[Mount Kazan]]** — Snow-capped southern peaks, gate to the Umberdeep.
 *   **[[Shaulding Woods]]** — Grasslands, beastfolk, and roaming undead.
 *   **[[Silent Hollow]]** — A wood of maddening silence, home to a hag.
-*   **[[The Deep End]]** — A watery abyss southwest of Silent Hollow.
+*   **[[Silent Hollow#The Deep End|The Deep End]] — A watery abyss southwest of Silent Hollow.
 *   **[[Dread Barrens]]** — Scorched ruins, giant bugs, and surface bulettes.
 
 ---
@@ -96,6 +96,9 @@ The six crowns that became one:
 
 *   **[[Rules & Mechanics]]** — House rules, resting, inspiration, leveling.
 *   **[[Red Lung]]** — The plague spreading across Haalan.
+
+
+---
 
 ![[Images/Player1.0.pdf]]
 

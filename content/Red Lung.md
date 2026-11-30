@@ -1,5 +1,5 @@
-A natural, non-magical respiratory illness active in [[Haalan]] for approximately 9 months since the start of the campaign [[Calendar, Time, & Holidays|(Sulday, the 7th of Vigus, 275 A.W.)]]. It causes severe breathing strain, coughing blood, and death. Due to overwhelmed healing resources, fatalities are high, driving growth in the forbidden worship of [[Gods, Faith, & The Forsaken|Velshara]].
+A virulent respiratory illness active in [[Haalan]] for approximately nine months ([[Calendar, Time, & Holidays|Sulday, the 7th of Vigus, 275 A.W.]]). Local apothecaries treat it as an aggressive, non-magical contagion, though its origins remain deeply suspect amid the rising activity of [[Gods, Faith, & The Forsaken|Velshara]]'s cults.
 
-- **Impact & Care:** Though treatable with divine healing magic, the rapid spread of the disease overwhelms available clerics and priests, leading to high mortality rates in communities lacking access to medical care. 
+- **Impact & Care:** Though treatable with divine healing magic, it causes severe breathing strain, coughing blood, and death. The rapid spread of the disease overwhelms available clerics and priests, leading to high mortality rates in communities lacking access to medical care. 
 
 **Notable Victims:** [[Valdemar Potts]]

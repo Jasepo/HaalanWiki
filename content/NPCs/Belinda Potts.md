@@ -2,7 +2,7 @@
 
 Though [[Valdemar Potts|Valdemar]] has since passed away, Belinda continues to run the shop on her own. Because his collection was so immense, even after all these years she still hasn't managed to sell through it all, making her store an essential stop for travelers looking for rare, unusual, and one-of-a-kind oddities.
 
-She has a twin brother called [[Byron Rutgork]]
+She has a twin brother called [[Byron Rutgork]].
 
 **Recent Events (Session 1):** [[Valdemar Potts|Valdemar]] was successfully laid to rest. Belinda hosted the memorial gathering at her two-story sandstone home in the [[Luvel|Crossways]] (adorned with green shutters, flower pots, and a brass lion-head knocker). [[Corben Wigglehand|Corben]] gifted her an enclosed reading display case with his transcription of _The Legend of the Three Fish_. Belinda sent the party to the [[Luvel|Sunmarket]] for ingredients to bake [[Valdemar Potts|Valdemar]]’s favorite tart and lavender dumplings.
 

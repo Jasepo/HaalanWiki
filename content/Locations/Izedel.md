@@ -1,6 +1,6 @@
-**Overview:** A cosmopolitan eastern coastal power with strong maritime traditions, rock gnomes origins, and a large immigrant population. Its position on the Aerrton Sea made it a natural entry point for travelers and foreign cultures. Izedel is one of the regions rumored to be reconsidering [[Borgan]]'s dominance.
+**Overview:** A cosmopolitan eastern coastal power with strong maritime traditions, [[Character Ancestries & Origins|rock gnome origins]], and a large immigrant population. Its position on the Aerrton Sea made it a natural entry point for travelers and foreign cultures. Izedel is one of the regions rumored to be reconsidering [[Borgan]]'s dominance.
 
-**History:** Once an independent nation and one of the six powers in the Thousand Years of War. Its historic capital is also called Izedel (a massive coastal city with ~1.2 million people).
+**History:** Once an independent nation and one of the six powers in the Thousand Year War. Its historic capital is also called Izedel (a massive coastal city with ~1.2 million people).
 
 - **Main Settlements:**
     

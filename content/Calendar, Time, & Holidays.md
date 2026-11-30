@@ -42,6 +42,6 @@ The [[Campaign Dashboard|campaign]] begins on **Sulday, the 7th of Vigus 275 A.W
 ## Eras & Seasons
 - **A.W. (After War):** The modern era of [[Haalan]]. 
 - **B.W. (Before the War):** Often ancient history that has been written, rewritten, and destroyed all over again.
-- **T.Y.W. (Thousand Year War):** The details of that history can be muddy due to "history being written by victor".
+- **T.Y.W. (Thousand Year War):** The details of that history can be muddy due to "history being written by the victor".
 
 Seasons go in a cycle of Winter, Spring, Summer, Fall, Winter... with each season lasting a little over three months. Some seasons tend to drag, especially an extra hot Summer or an unusually cold Winter.

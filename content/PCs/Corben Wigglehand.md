@@ -12,55 +12,24 @@ Corben was a promising inventor in [[Izedel]]. At the grand Inventor’s Fair, h
 
 ## Connections:  
   
-
-- Borin Cogspark (Uncle/Mentor): A retired Rock [[Character Ancestries & Origins|Gnome]] artificer living in [[Izedel|Frostfall]]. He believes Corben is innocent and secretly sends him letters with tinkering advice. He is too old to fight but provides emotional support.
+- Borin Cogspark (Uncle/Mentor): A retired [[Character Ancestries & Origins|Rock Gnome]] artificer living in [[Izedel|Frostfall]]. He believes Corben is innocent and secretly sends him letters with tinkering advice. He is too old to fight but provides emotional support.
 
 - Unknown Saboteur (Rival/Suspect): An inventor from [[Borgan]] who took second place at the fair. This person was seen arguing with the diplomat just before the explosion. Corben is convinced they framed him.  
   
-- Ortina Wigglehand (Mother): A respected jeweler in [[Izedel]]. She sent Corben a secret letter warning him not to come home, but she slipped him the schematics for the Steel Defender and some gold. She is currently under Crown surveillance.
+- Ortina Wigglehand (Mother): Respected jeweler in [[Izedel]]. In her last covert letter, she warned Corben that Crown agents were watching her workshop.
 
 ## Flaw: 
 
-Corben is a genius, but he is pathologically obsessed with cleanliness and order. He cannot stand grease on his hands. He constantly uses Prestidigitation to clean himself, his companions, his clothes, and his tools. He refuses to drink anything alcoholic, claiming regular ale "weakens the mind" and that water is enough. He talks to his tools and his Steel Defender as if they are living pets. If he sees a messy room or a poorly maintained machine, he must succeed on a Wisdom saving throw to resist the urge to stop everything and clean or fix it.
+Corben is a genius, but he is pathologically obsessed with cleanliness and order. He cannot stand grease on his hands. He constantly uses Prestidigitation to clean himself, his companions, his clothes, and his tools. He refuses to drink anything alcoholic, claiming regular ale "weakens the mind" and that water is enough. He talks to his tools and his Steel Defender as if they are living pets. If he sees a messy room or a poorly maintained machine, he must succeed on a [[Rules & Mechanics|Wisdom saving throw]] to resist the urge to stop everything and clean or fix it.
 
   
 ## Reasons to Cooperate in a Party:
 
 Corben is a wanted man with no money and no safe haven. He knows he cannot clear his name, perfect his Steel Defender, or survive the Crown's assassins alone. He is fiercely loyal to anyone who offers him a safe place to tinker and believes in his innocence.
 
-## In Game
+---
 
-I chose the Artificer starting equipment Option B (150 GP) and purchased the following items:
-
-Scale Mail (50 gp)
-
-Shield (10 gp)
-
-Dungeoneer's Pack (12 gp)
-
-Smith's Tools (20 gp)
-
-Tinker's Tools (50 gp)
-
-This comes to 142 GP total, leaving me with 8 GP.
-
-I also chose the Sage background, which gives me the following equipment:
-
-Book (History)
-
-Calligrapher's Supplies
-
-Parchment (8 sheets)
-
-Quarterstaff
-
-Robe
-
-And 8 GP, leaving me with 16 GP.
-
-For my spells, I have 2 Artificer cantrips, 2 Wizard cantrips from Magic Initiate, and 2 Gnome cantrips. For 1st-level spells, I have 2 prepared Artificer spells and 1 Wizard spell from Magic Initiate.
-
-## **How I met ~~your mother~~ Valdemar Potts**
+#### How Corben Met Valdemar Potts
 
 **The Fixer of [[Izedel]]**
 
@@ -82,7 +51,7 @@ But one old dockworker scratched his chin. "There's a gnome," he said. "Third fl
 
 The workshop was chaos. Gears and springs covered every surface. Blueprints were pinned to the walls. A half-finished mechanical leg sat on a workbench, its joints gleaming. And in the center of it all, a young rock gnome with grease on his sleeve and a Prestidigitation spell on his lips was muttering to a wrench.
 
-"No, no, no," the gnome said. "You're stripping the threads. Do you have any idea how difficult it is to find a replacement gear of this size in [[Izedel]]? Of course you don't. YOU'RE A WRENCH!!!!."
+"No, no, no," the gnome said. "You're stripping the threads. Do you have any idea how difficult it is to find a replacement gear of this size in Izedel? Of course you don't. YOU'RE A WRENCH!"
 
 [[Valdemar Potts|Valdemar]] cleared his throat. "Are you Corben Wigglehand?"
 
@@ -135,4 +104,36 @@ Corben pointed to the half-finished mechanical leg on his workbench. "It's going
 [[Valdemar Potts|Valdemar]] laughed. "I don't doubt it for a second."
 
 He left the workshop, closing the door gently behind him. But true to his word, [[Valdemar Potts|Valdemar]] never disappeared from Corben's life. From wherever his travels took him across [[Haalan]], he sent letters. Sometimes they were filled with grand tales of the [[The Six Realms|Everweald]]. Other times, they were just short notes asking if Corben had finally finished his four-legged machine. He would occasionally include small trinkets he found on the road; a smooth stone from the Aerrton Sea, a bent gear from an old ruin. And every time [[Valdemar Potts|Valdemar]] passed through [[Izedel]], he would climb those three flights of rickety stairs, knock on the workshop door, and tell Corben more stories.
+
+## In Game
+
+I chose the Artificer starting equipment Option B (150 GP) and purchased the following items:
+
+Scale Mail (50 gp)
+
+Shield (10 gp)
+
+Dungeoneer's Pack (12 gp)
+
+Smith's Tools (20 gp)
+
+Tinker's Tools (50 gp)
+
+This comes to 142 GP total, leaving me with 8 GP.
+
+I also chose the Sage background, which gives me the following equipment:
+
+Book (History)
+
+Calligrapher's Supplies
+
+Parchment (8 sheets)
+
+Quarterstaff
+
+Robe
+
+And 8 GP, leaving me with 16 GP.
+
+For my spells, I have 2 Artificer cantrips, 2 Wizard cantrips from Magic Initiate, and 2 Gnome cantrips. For 1st-level spells, I have 2 prepared Artificer spells and 1 Wizard spell from Magic Initiate.
 

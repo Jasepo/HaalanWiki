@@ -6,4 +6,4 @@
 
 - **Political Status:** Acts as the seat of the Crown and political center of the Unity. Following the death of the previous king and ascension of his young successor, Borgan faces growing political tension and ambition from regional powers.
 
-- **Military:** Royal Crown Guards wear distinct **crimson and gold** armor. The new monarch, King Lambert Boleslaus, took the throne at age 15 in a suspiciously rushed coronation; many view him as a puppet, while factions within the court operate through covert channels.
+- **Military:** Royal Crown Guards wear distinct **crimson and gold** armor. The new monarch, King Lambert Boleslaus, took the throne at age 15 in a suspiciously rushed coronation; many view him as a puppet, and whispers in regional markets suggest covert factions are quietly pulling the strings in the capital.

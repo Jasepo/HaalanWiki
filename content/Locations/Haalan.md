@@ -1,6 +1,7 @@
 Haalan is a nation born from a thousand years of war. For thousands of years, six societies divided by mountains, rivers, deserts, and seas fought continuously while the [[Gods, Faith, & The Forsaken|gods]] watched. Armies marched across [[Borgan]] beneath gold and crimson banners, warships burned along the shores of [[Izedel]], and the deserts of [[Luvel]] swallowed the bones of soldiers. Forests were felled, cities were burned, and generations knew nothing but war.
 
-> [!success] The Unification (Year 0 A.W.)
+> [!success] The Unification (Year 0 A.W.)  
+>  
 > *Six crowns became one. A thousand years of silence.*
 > Eventually, the kingdoms grew tired of burying their own children. Representatives of the six powers gathered in [[Borgan]], laid down their weapons, and brought six crowns together so six nations became one, forming a new kingdom: **Haalan**.
 
@@ -9,7 +10,7 @@ Haalan is a nation born from a thousand years of war. For thousands of years, si
 
 ![[Haalan World Map.png]]
 
-Its size and scale are modeled after real-world Australia, featuring six diverse geographic terrains: 
+Haalan is a sprawling continent spanning thousands of miles, encompassing six distinct geographical biomes across vast wilderness: 
 
 - Hot deserts in the east ([[Luvel]])
 - Mountain ranges in the south ([[Izedel]])

@@ -1,10 +1,10 @@
-- **Standard Ancestries:** Humans, dwarves, elves, halflings, and gnomes make up most of [[Haalan|Haalani]] population. Orcs, goblins, and beastfolk are also established. Regional culture matters more than ancestry.
+- **Standard Ancestries:** Humans, dwarves, elves, halflings, and gnomes make up most of the [[Haalan|Haalani]] population. Orcs, goblins, and beastfolk are also established. Regional culture matters more than ancestry.
 
 ## Gnomes of Haalan:
 
 - **Forest Gnomes:** From the region near [[Mivolan]].
 - **Rock Gnomes:** From the region of [[Izedel]].
-- **Deep Gnomes:** From [[The Umberdeep & Underground|underground]] regions of [[Mount Kazan]] and [[The Umberdeep & Underground|Umberdeep]].
+- **Deep Gnomes:** From underground regions of [[Mount Kazan]] and the [[The Umberdeep & Underground|Umberdeep]].
 - _Traits:_ Intelligent, cunning, highly industrious, capable of working on projects for days without stopping to eat or sleep.
 
 ## Dragonborn & Kobolds

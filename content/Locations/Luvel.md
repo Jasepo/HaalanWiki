@@ -2,7 +2,8 @@
 
 **Starting Location:** The adventure begins here in Luvel.
 
-> [!warning] The [[Red Lung]] Outbreak
+> [!warning] The Red Lung Outbreak  
+>  
 > The Curlew Dunes Memory Gardens are rapidly expanding to accommodate the rising death toll. The contagious respiratory illness has overwhelmed local healing resources, driving significant growth in the forbidden worship of [[Gods, Faith, & The Forsaken|Velshara]].
 
 #### **Key Districts:**
@@ -17,7 +18,7 @@
     
 - **The Stonewall**: The ordinary residential neighborhoods.
     
-- **The Light Ward**: The government offices, ports, civic institutions, and educational facilities. It is home to _The House of the Open Pages_, a modest three-story building marked by blue doors painted with an open book and rising sun. The building features ivy, window flower boxes, a courtyard (with a persistent pigeon problem), a public library, and dormitory cots.
+- **The Light Ward**: The government offices, ports, civic institutions, and educational facilities. It is home to _The House of Open Pages_, a modest three-story building marked by blue doors painted with an open book and rising sun. The building features ivy, window flower boxes, a courtyard (with a persistent pigeon problem), a public library, and dormitory cots.
 
 **Balchur Pass:** Major geographic mountain water route controlled by Luvel.
 
@@ -25,15 +26,15 @@
 
 **The Sunmarket:**
 
-- **The Rolling Pin:** Renowned bakery operated by halfling baker [[2026-11-06|Fenwick Thistledown]] and his lookalike kin; famous for artisan breads, cornbread, and fresh pastries.
+- **The Rolling Pin:** Renowned bakery operated by halfling baker [[2026-11-06#^npc-fenwick|Fenwick Thistledown]] and his lookalike kin; famous for artisan breads, cornbread, and fresh pastries.
     
-- **The Saffron Serpent:** A spice and herb pavilion managed by [[2026-11-06|Madame Saffira]], carrying exotic herbs, nightshade, Canis root, moon sugar, and lavender.
+- **The Saffron Serpent:** A spice and herb pavilion managed by [[2026-11-06#^npc-saffira|Madame Saffira]], carrying exotic herbs, nightshade, Canis root, moon sugar, and lavender.
     
-- **The Black Kettle:** A popular coffeehouse and community hub established by [[2026-11-06|Garrick Blackbrew]]; specializes in triple-shot espressos, cold brews, and imported teas.
+- **The Black Kettle:** A popular coffeehouse and community hub established by [[2026-11-06#^npc-blackbrew|Garrick Blackbrew]]; specializes in triple-shot espressos, cold brews, and imported teas.
     
-- **Bramblewick’s Basket:** An outdoor produce stall run by the elderly forest gnome [[2026-11-06|Nessa Bramblewick]]; stocks fresh regional produce and snowberries.
+- **Bramblewick’s Basket:** An outdoor produce stall run by the elderly forest gnome [[2026-11-06#^npc-bramblewick|Nessa Bramblewick]]; stocks fresh regional produce and snowberries.
     
-- **Butterbarrel’s Best:** A dairy and livestock stall managed by a hill dwarf, [[2026-11-06|Dorrin]]; sells goat milk, assorted artisan cheeses, and features "award-winning" show goats (e.g., Malek and Eddie).
+- **Butterbarrel’s Best:** A dairy and livestock stall managed by a hill dwarf, [[2026-11-06#^npc-dorrin|Dorrin]]; sells goat milk, assorted artisan cheeses, and features "award-winning" show goats (e.g., Malek and Eddie).
     
 - ***Just Mentioned:*** The Gilded Quill (bookstore/cartography shop run by Eldrin Vale), Butcher’s Block (meats run by Grand Amaro), and Root & Remedy (herbalist run by Eliswyn Mosswhipper).
 
@@ -43,6 +44,6 @@
 - **Political Stance:** Politically neutral, maintaining that [[Haalan]] is most prosperous when trade and regional stability are preserved.
 - **Geographic Control:** Controls the **Balchur Pass**, a critical mountain water route opening, serving as a primary transit lane across the continental split.
 
->[!quote] Patryk [[2026-10-30|Session 0]]
->
->"Luvel kind of controls that area where the water passage goes through, and that is probably the easiest and quickest way to reach [[Borgan]] all the way from the east."
+> [!quote] Luvel Harbor Master Lore  
+>  
+> "Luvel kind of controls that area where the water passage goes through, and that is probably the easiest and quickest way to reach [[Borgan]] all the way from the east."
