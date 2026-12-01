@@ -18,7 +18,7 @@ The [[Campaign Dashboard|campaign]] begins on **Sulday, the 7th of Vigus 275 A.W
 ## Days of the Week
 - **Varday** always falls on a 1st, 8th, 15th, and 22nd.
 - **Thaelday** always falls on 2nd, 9th, 16th, and 23rd.
-- **Wisdary** always falls on 3rd, 10th, 17th, and 24th.
+- **Wisday** always falls on 3rd, 10th, 17th, and 24th.
 - **Selday** always falls on 4th, 11th, 18th, and 25th.
 - **Ravday** always falls on 5th, 12th, 19th, and 26th.
 - **Tolday** always falls on 6th, 13th, 20th, and 27th.
