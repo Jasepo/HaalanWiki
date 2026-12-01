@@ -8,7 +8,7 @@
 
 > [!tip] Travel Time  
 >  
-> Haalan is a massive continent, comparable in size to real-world Australia. Traveling from [[Luvel]] to [[Borgan]] takes approximately 32 days. Extensive journeys must be carefully calculated.
+> Haalan is a vast continent spanning thousands of miles across diverse wilderness. Traveling from [[Luvel]] to [[Borgan]] takes approximately 32 days. Extensive journeys must be carefully calculated.
 
 #### Resting & Inspiration
 

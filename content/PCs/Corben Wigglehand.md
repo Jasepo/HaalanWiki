@@ -107,33 +107,46 @@ He left the workshop, closing the door gently behind him. But true to his word, 
 
 ## In Game
 
-I chose the Artificer starting equipment Option B (150 GP) and purchased the following items:
+> [!info] Build Summary
+> Corben began play at **Level 1** using the Artificer starting equipment **Option B (150 gp)** and the **Sage** background. Starting coin after purchases: **16 gp**.
 
-Scale Mail (50 gp)
+### Equipment Purchases
 
-Shield (10 gp)
+| Item | Cost |
+|:---|:---:|
+| Scale Mail | 50 gp |
+| Shield | 10 gp |
+| Dungeoneer's Pack | 12 gp |
+| Smith's Tools | 20 gp |
+| Tinker's Tools | 50 gp |
+| **Subtotal** | **142 gp** |
+| **Remaining from 150 gp** | **8 gp** |
 
-Dungeoneer's Pack (12 gp)
+### Sage Background Equipment
 
-Smith's Tools (20 gp)
+The Sage background grants the following, plus **8 gp**:
 
-Tinker's Tools (50 gp)
+| Item | Notes |
+|:---|:---|
+| Book (History) | Reference text |
+| Calligrapher's Supplies | For forgery and rubbings |
+| Parchment (8 sheets) | Consumable |
+| Quarterstaff | Backup melee weapon (1d6) |
+| Robe | Worn under armor or in town |
 
-This comes to 142 GP total, leaving me with 8 GP.
+> [!success] Final Gold
+> 8 gp (Artificer remainder) + 8 gp (Sage) = **16 gp total**
 
-I also chose the Sage background, which gives me the following equipment:
+### Spells & Cantrips
 
-Book (History)
+> [!example]- Cantrips (6 total)
+> - **2 Artificer cantrips**
+> - **2 Wizard cantrips** (via *Magic Initiate*)
+> - **2 Gnome cantrips**
+>
 
-Calligrapher's Supplies
 
-Parchment (8 sheets)
-
-Quarterstaff
-
-Robe
-
-And 8 GP, leaving me with 16 GP.
-
-For my spells, I have 2 Artificer cantrips, 2 Wizard cantrips from Magic Initiate, and 2 Gnome cantrips. For 1st-level spells, I have 2 prepared Artificer spells and 1 Wizard spell from Magic Initiate.
+> [!example]- 1st-Level Spells (3 prepared)
+> - **2 Artificer spells** (prepared)
+> - **1 Wizard spell** (via *Magic Initiate*, cast once per long rest without a slot)
 
