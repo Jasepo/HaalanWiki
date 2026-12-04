@@ -4,6 +4,6 @@
 - **Reputation:** To outsiders, the settlement and its people are often viewed as a dark, shady, and mysterious organization. 
 - **[[The Brasswright Guild]]:** Hosts one of the most prominent chapters of the [[The Brasswright Guild|guild]], likely providing the necessary tools, weapons, and engineering support to hold the mountain line.
 
-> [!quote] Black Lantern Adage  
->  
+> [!quote] A Mercenary's Observation
+>
 > "[[Black Lanterns]] don't really go to [[Borgan]] or [[Drabasha]] much, because there's really no work for them there... most of their real work is in the [[Mount Kazan|mountain ranges]], and through into the [[The Umberdeep & Underground|Umberdeep]]."

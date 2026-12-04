@@ -50,7 +50,7 @@ The six crowns that became one:
 
 *   **[[The Brasswright Guild]]** — Haalan's tinkers, inventors, and artificers.
 *   **[[Grand Arcanum]]** — The most prestigious academy of magic in the world.
-*   **[[Black Lanterns]]** — Monster hunters of the mountain ranges, headquartered in **[[Silverstone]]**.
+*   **[[Black Lanterns]]** — Monster hunters of the mountain ranges.
 
 ---
 

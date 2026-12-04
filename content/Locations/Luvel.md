@@ -44,6 +44,6 @@
 - **Political Stance:** Politically neutral, maintaining that [[Haalan]] is most prosperous when trade and regional stability are preserved.
 - **Geographic Control:** Controls the **Balchur Pass**, a critical mountain water route opening, serving as a primary transit lane across the continental split.
 
-> [!quote] Luvel Harbor Master Lore  
->  
-> "Luvel kind of controls that area where the water passage goes through, and that is probably the easiest and quickest way to reach [[Borgan]] all the way from the east."
+> [!quote] Words from a Luveli Ship Captain
+>
+> "[[Luvel]] kind of controls that area where the water passage goes through, and that is probably the easiest and quickest way to reach [[Borgan]] all the way from the east. You want to cross the [[Haalan|continent]]? You pay the toll."
