@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-10-30T16:49:37.907Z
+modified: 2026-12-04T14:58:29.930Z
+---
+
 > [!info]- Quick Reference  
 >  
 > **Current Date:** Varday, the 8th of Vigus, 275 A.W. (middle of the night)

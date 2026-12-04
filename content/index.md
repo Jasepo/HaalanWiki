@@ -1,6 +1,10 @@
 ---
+publish: true
 title: Haalan Campaign Wiki
+created: 2026-11-30T18:43:54.951Z
+modified: 2026-12-04T14:57:58.043Z
 ---
+
 
 *✦ Six crowns became one. A thousand years of silence.*
 

@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-10-30T16:47:23.368Z
+modified: 2026-12-04T14:57:36.461Z
+---
+
 **Starting Level & Stats:** Level 1 start with Point Buy for stats.
 
 **Firearms:** Exist, but gunpowder is scarce in the wilderness and must be purchased or made. Crossbolts and arrows are more easily available.

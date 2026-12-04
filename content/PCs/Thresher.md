@@ -1,5 +1,10 @@
+---
+publish: true
+created: 2026-11-04T01:17:43.857Z
+modified: 2026-12-04T14:59:12.088Z
+---
 
-![[Thresher Token.png]]
+![[Images/Thresher Token.png]]
 
 **Overview:** A seasoned rogue and former member of the [[Black Lanterns]] stationed in [[Luvel]]. He resides in the upstairs quarters of the _Broken Shillelagh_ bar in the [[Luvel|Shallows district]], operated by [[Caldeer]]. On the back of one of his hands he has the [[Black Lanterns|Black Lantern]] symbol of his former [[Black Lanterns|brotherhood]].
 

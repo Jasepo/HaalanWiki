@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-10-30T16:15:11.231Z
+modified: 2026-12-04T14:58:10.300Z
+---
+
 - **The Origin of Faith:** According to ancient traditions, Gods once lived physically in the Mortal World. Mortals eventually rejected the Gods' commands to fight their divine wars, made peace, and built civilizations. Those who chose worship were cast into the [[The Umberdeep & Underground|underground]].
 
 - **Clerics in Haalan:** Clerics do not need to worship a god. Divine magic comes from absolute conviction in a belief, teaching, community, philosophy, or spiritual tradition (faith itself). Congregations are communities built around shared teachings rather than traditional temples.

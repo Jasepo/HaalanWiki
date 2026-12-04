@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-10-30T16:23:43.544Z
+modified: 2026-12-04T14:59:50.188Z
+---
+
 Wooded area with a strange, maddening silence and magical atmosphere, home to a hag.
 
 **[[Borgan]]** and **Silent Hollow** are both located on the western half of the [[Haalan|continent]], with [[Borgan]] sitting further north and Silent Hollow positioned in the southwestern forested region.

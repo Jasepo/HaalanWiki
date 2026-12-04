@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-10-30T16:15:11.231Z
+modified: 2026-12-04T14:57:28.388Z
+---
+
 1. **The Mortal World:** Physical surface world of [[Haalan]] and surrounding areas.
 
 2. **The Everweald:** The fey realm of ancient magic, strange beauty, untamed nature, madness, and lack of balance.

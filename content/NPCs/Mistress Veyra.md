@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-11-10T22:42:33.480Z
+modified: 2026-12-04T14:59:30.091Z
+---
+
 **Overview:** An elusive scholar or authenticator residing in [[Luvel]]. The recipient named on the dying royal messenger’s parcel, tasked by King Lambert with discreetly verifying an ancient relic before the next full moon.
 
 - **Connections:** Central to the main mystery; potential expert on the Thousand Year War, the [[Gods, Faith, & The Forsaken|Six Gods]], or ancient ciphers.

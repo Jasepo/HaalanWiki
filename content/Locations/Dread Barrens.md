@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-11-04T01:53:54.152Z
+modified: 2026-12-04T15:00:27.636Z
+---
+
 **Overview:** Scorching desert near [[Luvel]].
 
 > [!danger] Rumored Umberdeep Entrance  

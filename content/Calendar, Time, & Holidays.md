@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-10-30T16:21:40.362Z
+modified: 2026-12-04T14:58:41.766Z
+---
+
 A [[Haalan|Haalani]] year contains 364 days, divided into 13 months of 28 days each. Every month therefore consists of exactly four seven-day weeks, giving the year exactly 52 weeks. The dates always fall on the same weekday, making a [[Haalan|Haalani]] calendar easy to understand. 
 
 The [[Campaign Dashboard|campaign]] begins on **Sulday, the 7th of Vigus 275 A.W.**, just six days after First Morning, at the beginning of a new year.

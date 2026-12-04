@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-10-30T16:18:24.307Z
+modified: 2026-12-04T14:59:38.740Z
+---
+
 **Overview:** Belinda Potts is a pragmatic dwarven merchant based in the coastal city of [[Luvel]]. She was married to the adventurer [[Valdemar Potts]], whom she once handed a strict ultimatum: settle down and make a home with her, or keep wandering the road alone. Choosing Belinda, [[Valdemar Potts|Valdemar]] hung up his sword, and together the couple opened a shop to sell off the vast hoard of gear, artifacts, and strange relics he had accumulated across his years of adventuring.
 
 Though [[Valdemar Potts|Valdemar]] has since passed away, Belinda continues to run the shop on her own. Because his collection was so immense, even after all these years she still hasn't managed to sell through it all, making her store an essential stop for travelers looking for rare, unusual, and one-of-a-kind oddities.
@@ -25,4 +31,4 @@ Please travel safely,
 
 Belinda Potts.
 
-![[letter.png]]
+![[Images/letter.png]]

@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-10-30T16:11:35.165Z
+modified: 2026-12-04T15:00:25.373Z
+---
+
 Haalan is a nation born from a thousand years of war. For thousands of years, six societies divided by mountains, rivers, deserts, and seas fought continuously while the [[Gods, Faith, & The Forsaken|gods]] watched. Armies marched across [[Borgan]] beneath gold and crimson banners, warships burned along the shores of [[Izedel]], and the deserts of [[Luvel]] swallowed the bones of soldiers. Forests were felled, cities were burned, and generations knew nothing but war.
 
 > [!success] The Unification (Year 0 A.W.)  
@@ -8,7 +14,7 @@ Haalan is a nation born from a thousand years of war. For thousands of years, si
 ---
 ## The Lay of the Land
 
-![[Haalan World Map.png]]
+![[Images/Haalan World Map.png]]
 
 Haalan is a sprawling continent spanning thousands of miles, encompassing six distinct geographical biomes across vast wilderness: 
 

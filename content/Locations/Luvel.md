@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2026-10-30T16:13:08.488Z
+modified: 2026-12-04T15:00:17.205Z
+---
+
 **Overview:** A vast coastal-desert region famous for commerce and its control of Balchur Pass, the great water route through the central mountains. Luvel is industrious, practical, and politically neutral.
 
 **Starting Location:** The adventure begins here in Luvel.
