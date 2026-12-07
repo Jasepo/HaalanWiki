@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:15:11.231Z
-modified: 2026-12-04T14:57:28.388Z
+modified: 2026-12-07T20:39:26.314Z
 ---
 
 1. **The Mortal World:** Physical surface world of [[Haalan]] and surrounding areas.
@@ -22,3 +22,9 @@ modified: 2026-12-04T14:57:28.388Z
 - **The Final Shore:** The plane of the dead. Traditional burial practices serve as a send-off to the Final Shore, which some believe is located between the surface soil and the [[The Umberdeep & Underground|Umberdeep]].
 - **The Everweald:** Equivalent to the fey realm. Travel is dangerous and life-altering, though thrill-seekers or substance users occasionally access it. It serves as the ancestral origin for species such as [[Character Ancestries & Origins|Harengons]].
 - **First Breath & Infernal Reach:** Crossover from the First Breath to the mortal world is extremely rare.
+
+---
+
+![[Images/Planes.png]]
+
+---
