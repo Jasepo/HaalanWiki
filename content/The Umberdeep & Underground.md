@@ -1,10 +1,10 @@
 ---
 publish: true
 created: 2026-10-30T16:15:43.405Z
-modified: 2026-12-04T14:57:19.014Z
+modified: 2026-12-08T22:17:25.763Z
 ---
 
-- **Overview:** The physical underworld beneath the surface. It is wet, dark, and dangerous. There is no royalty overlooking it, so people fend for themselves, living in small settlements closer to the surface for basic necessities.
+**Overview:** The physical underworld beneath the surface. It is wet, dark, and dangerous. There is no royalty overlooking it, so people fend for themselves, living in small settlements closer to the surface for basic necessities.
 
 - **Inhabitants:** Drow, Duergar, and Svirfneblin (Umberdeep Elves, Dwarves, and Gnomes). Deep gnomes originate here and in [[Mount Kazan]]. Beyond monsters, the Umberdeep features hardened, self-reliant local communities and skilled subterranean warriors who know how to survive the harsh dark.
 

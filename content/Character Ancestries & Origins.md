@@ -1,10 +1,10 @@
 ---
 publish: true
 created: 2026-10-30T16:21:40.362Z
-modified: 2026-12-04T14:58:26.502Z
+modified: 2026-12-08T22:31:29.812Z
 ---
 
-- **Standard Ancestries:** Humans, dwarves, elves, halflings, and gnomes make up most of the [[Haalan|Haalani]] population. Orcs, goblins, and beastfolk are also established. Regional culture matters more than ancestry.
+**Standard Ancestries:** Humans, dwarves, elves, halflings, and gnomes make up most of the [[Haalan|Haalani]] population. Orcs, goblins, and beastfolk are also established. Regional culture matters more than ancestry.
 
 ## Gnomes of Haalan:
 
