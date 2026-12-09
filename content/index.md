@@ -2,7 +2,7 @@
 publish: true
 title: Haalan Campaign Wiki
 created: 2026-11-30T18:43:54.951Z
-modified: 2026-12-04T14:57:58.043Z
+modified: 2026-12-09T15:35:51.297Z
 ---
 
 
@@ -61,7 +61,7 @@ The six crowns that became one:
 ## Dangerous Places
 
 *   **[[Mount Kazan]]** — Snow-capped southern peaks, gate to the Umberdeep.
-*   **[[Shaulding Woods]]** — Grasslands, beastfolk, and roaming undead.
+*   **[[Shaulding Woods]]** — Grasslands, beast folk, and roaming undead.
 *   **[[Silent Hollow]]** — A wood of maddening silence, home to a hag.
 *   **[[Silent Hollow#The Deep End|The Deep End]]** — A watery abyss southwest of Silent Hollow.
 *   **[[Dread Barrens]]** — Scorched ruins, giant bugs, and surface bulettes.

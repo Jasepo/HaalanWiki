@@ -1,10 +1,10 @@
 ---
 publish: true
 created: 2026-10-30T16:14:32.250Z
-modified: 2026-12-04T14:57:32.486Z
+modified: 2026-12-09T15:37:35.992Z
 ---
 
-**Overview:** The official tinkers' guild of [[Haalan]], representing inventors, tinkers, engineers, clockmakers, and artificers throughout the nation. Its most prominent chapters are located in [[Izedel]], [[Borgan]], and [[Silverstone]].
+**Overview:** The official tinkers' guild of [[Haalan]], representing inventors, tinkers, engineers, clock makers, and artificers throughout the nation. Its most prominent chapters are located in [[Izedel]], [[Borgan]], and [[Silverstone]].
 
 > [!info] Benefits & Features  
 >  

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:15:11.231Z
-modified: 2026-12-08T22:31:22.549Z
+modified: 2026-12-09T15:34:57.718Z
 ---
 
 **The Origin of Faith:** According to ancient traditions, Gods once lived physically in the Mortal World. Mortals eventually rejected the Gods' commands to fight their divine wars, made peace, and built civilizations. Those who chose worship were cast into the [[The Umberdeep & Underground|underground]].
@@ -24,7 +24,7 @@ modified: 2026-12-08T22:31:22.549Z
   
 - **Odrun:** An elderly, broad-shouldered warrior with a magnificent braided gray beard, thick arms, and hands blackened by centuries of smithing. He wore a leather apron over practical garments, with a smith's hammer in one hand and an open book in the other. His expression is thoughtful and patient. God of Knowledge, associated with [[Drabasha]].
   
-- **Thaelwyn:** A towering sea elf figure, possessing both masculine and feminine features in perfect harmony. Their tall, powerful physique contrasts with their delicate facial features, flowing hair resembling tangled seaweed, and a crown of branching coral and antlers. Their skin carried the shifting colors of forests and oceans, while their garments appeared woven from leaves, kelp, and driftwood. Neither a man nor a woman, Thaelwyn embodies the duality of nature, representing the fluid balance between creation and destruction, tranquility and ferocity, land and sea. God of Nature, associated with [[Regalla]].
+- **Thaelwyn:** A towering sea elf figure, possessing both masculine and feminine features in perfect harmony. Their tall, powerful physique contrasts with their delicate facial features, flowing hair resembling tangled seaweed, and a crown of branching coral and antlers. Their skin carried the shifting colors of forests and oceans, while their garments appeared woven from leaves, kelp, and driftwood. Neither a man nor a woman, Thaelwyn embodies the duality of nature, representing the fluid balance between creation and destruction, tranquility, and ferocity, land, and sea. God of Nature, associated with [[Regalla]].
 
 #### The Three Forsaken (Forbidden Cults)
 
