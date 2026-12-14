@@ -1,14 +1,16 @@
 ---
 publish: true
 created: 2026-10-30T16:15:11.231Z
-modified: 2026-12-09T15:34:57.718Z
+modified: 2026-12-14T23:18:06.206Z
 ---
 
 **The Origin of Faith:** According to ancient traditions, Gods once lived physically in the Mortal World. Mortals eventually rejected the Gods' commands to fight their divine wars, made peace, and built civilizations. Those who chose worship were cast into the [[The Umberdeep & Underground|underground]].
+###### The Divine Vault & The Six Keys
+Ancient historical tradition holds that prior to the retreat of the gods and the unification of mortal kingdoms, the six regional deities sealed their combined wealth and power in a subterranean vault. Access requires six interlocking, multi-dial mechanism coins, each forged by a specific deity and scattered across Haalan's six geographic regions. Knowledge of the vault is actively suppressed by the Crown and its court advisors.
 
-- **Clerics in Haalan:** Clerics do not need to worship a god. Divine magic comes from absolute conviction in a belief, teaching, community, philosophy, or spiritual tradition (faith itself). Congregations are communities built around shared teachings rather than traditional temples.
 #### Modern View on Religion & Clerical Power
 
+- **Clerics in Haalan:** Clerics do not need to worship a god. Divine magic comes from absolute conviction in a belief, teaching, community, philosophy, or spiritual tradition (faith itself). Congregations are communities built around shared teachings rather than traditional temples.
 - **Secular Shift:** Coinciding with the founding of [[Haalan]] 275 years ago, society largely abandoned worship, believing that the old gods' influence only incited endless war. Modern [[Haalan|Haalani]] culture prioritizes technology, cooperation, and knowledge over religion, treating the old deities as ancient mythology.
 - **Internal Faith:** Clerical power does not depend on external divine entities; magic stems entirely from internal conviction and personal faith.
 

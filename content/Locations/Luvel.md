@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:13:08.488Z
-modified: 2026-12-04T15:00:17.205Z
+modified: 2026-12-14T23:14:51.792Z
 ---
 
 **Overview:** A vast coastal-desert region famous for commerce and its control of Balchur Pass, the great water route through the central mountains. Luvel is industrious, practical, and politically neutral.
@@ -43,6 +43,14 @@ modified: 2026-12-04T15:00:17.205Z
 - **Butterbarrel’s Best:** A dairy and livestock stall managed by a hill dwarf, [[2026-11-06#^npc-dorrin|Dorrin]]; sells goat milk, assorted artisan cheeses, and features "award-winning" show goats (e.g., Malek and Eddie).
     
 - ***Notable Mentions:*** The Gilded Quill (bookstore/cartography shop run by Eldrin Vale), Butcher’s Block (meats run by Grand Amaro), and Root & Remedy (herbalist run by Eliswyn Mosswhipper).
+
+###### Commercial & Residential Additions
+
+- **The Full Barrel:** A breakfast and brunch tavern situated near the commercial avenues. The eccentric proprietor constructs all furnishings—including tables, seating, and tableware—from repurposed barrels. Employs [[NPCs/Tiff|Tiff]], a chatty tiefling waitress. Closes daily at 2:00 PM. Frequented biweekly by [[PCs/Thresher|Thresher]].
+- **14 Rosewater Lane:** An upscale private estate located within **The Heights**, cited as the residence of an anonymous noblewoman seeking private investigation services.
+
+###### The Subterranean Sewers
+An expansive network of ancient sandstone channels beneath Luvel predating modern surface construction. Prone to flooding and inhabited by independent bandit crews operating toll gates. Crumbling side passages breach into uncharted depths, occasionally allowing [[The Umberdeep & Underground|Umberdeep]] fauna—such as predatory Weeping Crawlers and mutated giant frogs—to surface. Houses fortified safehouses, including the hideout used by [[NPCs/Mistress Veyra|Mara Veyra]].
 
 #### Economy & Exports
 

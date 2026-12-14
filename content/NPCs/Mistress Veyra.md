@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-10T22:42:33.480Z
-modified: 2026-12-04T14:59:30.091Z
+modified: 2026-12-14T23:12:20.368Z
 ---
 
 **Overview:** An elusive scholar or authenticator residing in [[Luvel]]. The recipient named on the dying royal messenger’s parcel, tasked by King Lambert with discreetly verifying an ancient relic before the next full moon.
@@ -16,3 +16,10 @@ modified: 2026-12-04T14:59:30.091Z
 > - **Mirabel Veyra:** A retired Grand Arcanum scholar. *(Lead provided by Nixie at [[Luvel#^gilded-rose|The Gilded Rose]]).*
 > 
 > It is currently unknown which of these candidates is the true intended recipient of the royal parcel, or if they are all connected to the mystery.
+
+### Status & Revelation (Varday, 8th of Vigus, 275 A.W.)
+- **Identity Confirmed:** Mara Veyra, proprietor of *Antiques and Curiosities*, was authenticated as the intended recipient of the royal courier's parcel.
+- **Current Disposition:** Operating out of a fortified subterranean safehouse within the Luvel sewer system, guarded by a dwarf sentry and contracted to the Tabaxi smuggler [[NPCs/Rys|Rys]]. Preparing to flee Haalan once her study is concluded.
+- **Vault Lore:** Confirmed the six-dial coin is an authentic, non-manmade mechanism forged prior to human dominance. Identified it as one of six keys required to access an ancient vault of godly riches rumored to reside deep underground near [[Locations/Great Fang Lake|Great Fang Lake]].
+- **The Royal Court:** Disclosed that the 15-year-old King Lambert Boleslaus is largely a figurehead; governance and covert operations (including crimson-and-gold pursuit squads) are directed by court advisors known as [[Factions & Institutions/The Seekers|The Seekers]].
+- **Custody Arrangement:** Retaining the six-dial coin and a historical reference tome for a 48-hour study period. Paid the party an advance of 25 gp each for their discretion and delivery.
