@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:49:37.907Z
-modified: 2026-12-14T23:14:18.130Z
+modified: 2026-12-14T23:44:26.939Z
 ---
 
 > [!info]- Quick Reference  
@@ -12,7 +12,7 @@ modified: 2026-12-14T23:14:18.130Z
 
 ### Active Quests
 
-1. [ ] **The Royal Courier’s Parcel & The Godly Vault**: Delivered the royal parcel to [[NPCs/Mistress Veyra|Mara Veyra]] in her subterranean sanctuary beneath Luvel. Authenticated the relic as an ancient, non-manmade mechanism acting as one of six keys to a divine vault sealed before the fall of Haalan, rumored to lie near [[Locations/Great Fang Lake|Great Fang Lake]]. Mara holds the coin and historical treatise for a two-day study window while [[NPCs/Rys|Rys]] coordinates her extraction from the city.
+1. [ ] **The Royal Courier’s Parcel & The Godly Vault**: Delivered the royal parcel to [[NPCs/Mistress Veyra|Mara Veyra]] in her subterranean sanctuary beneath Luvel. Authenticated the relic as an ancient, non-manmade mechanism acting as one of six keys to a divine vault sealed before the fall of Haalan, rumored to lie near Great Fang Lake. Mara holds the coin and historical treatise for a two-day study window while [[NPCs/Rys|Rys]] coordinates her extraction from the city.
 
 2. [ ] **The Missing Possession of Rosewater Lane**: Investigate the inquiry delivered to [[PCs/Thresher|Thresher]] at Caldeer's tavern. Meet with an anonymous, wealthy female patron at 14 Rosewater Lane in [[Locations/Luvel#The Heights|The Heights]] regarding an unstated lost item.
 
