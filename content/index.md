@@ -2,7 +2,7 @@
 publish: true
 title: Haalan Campaign Wiki
 created: 2026-11-30T18:43:54.951Z
-modified: 2026-12-09T15:35:51.297Z
+modified: 2026-12-14T22:47:41.972Z
 ---
 
 
@@ -93,6 +93,7 @@ The six crowns that became one:
 *   **[[2026-10-30]]** — Session 0: World introduction and character setup.
 *   **[[2026-11-06]]** — Session 1: Valdemar's funeral, the Sunmarket, and the royal parcel.
 *   **[[2026-11-13]]** — Session 2: The Brasswright Guild, the bottomless pit, and the Antique Shop Heist.
+* **[[2026-12-11]]** — Session 3: Rys, Luvel Sewers, and the secrets of the god-made Vault.
 
 ---
 
