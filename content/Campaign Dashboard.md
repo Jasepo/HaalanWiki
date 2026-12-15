@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:49:37.907Z
-modified: 2026-12-15T02:43:03.319Z
+modified: 2026-12-15T13:17:33.962Z
 ---
 
 > [!info]- Quick Reference  
@@ -13,7 +13,7 @@ modified: 2026-12-15T02:43:03.319Z
 ### Active Quests
 
 1. [ ] **The Royal Courier’s Parcel & The Godly Vault**: Delivered the royal parcel to [[Mistress Veyra|Mara Veyra]] in her subterranean sanctuary beneath [[Luvel#^luvel-sewers|Luvel]]. Authenticated the relic as an ancient, non-manmade mechanism acting as one of six keys to a divine vault sealed before the fall of Haalan, rumored to lie near [[The Umberdeep & Underground#^great-fang-lake|Great Fang Lake]]. [[Mistress Veyra|Mara]] holds the coin and historical treatise for a two-day study window while Rys coordinates her extraction from the city.
-2. [ ] **The Missing Possession of Rosewater Lane**: Investigate the inquiry delivered to Thresher at Caldeer's tavern. Meet with an anonymous, wealthy female patron at 14 Rosewater Lane in [[Luvel#^luvel-the-heights|The Heights]] regarding an unstated lost item.
+2. [ ] **The Missing Possession of Rosewater Lane**: Investigate the inquiry delivered to Thresher at Kaldeer's tavern. Meet with an anonymous, wealthy female patron at 14 Rosewater Lane in [[Luvel#^luvel-the-heights|The Heights]] regarding an unstated lost item.
 3. [ ] **The Six Godly Keys**: Gather intelligence on the remaining five mechanism coins scattered across Haalan's six geographic regions, each tied to an original deity.
 
 #### Corben Quests
