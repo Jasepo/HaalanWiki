@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:13:08.488Z
-modified: 2026-12-15T00:51:00.381Z
+modified: 2026-12-15T01:01:35.658Z
 ---
 
 **Overview:** A vast coastal-desert region famous for commerce and its control of Balchur Pass, the great water route through the central mountains. Luvel is industrious, practical, and politically neutral.
@@ -20,7 +20,7 @@ modified: 2026-12-15T00:51:00.381Z
     
 - **The Crossways:** The market and commercial district featuring the massive Sunmarket shopping center in the middle. Most merchants live here. [[Belinda Potts]] lives here, and [[The Brasswright Guild]] is also located here, where [[Professor Marchenko]] resides. Notable businesses include *The Gilded Rose* (an upscale brothel/lounge featuring pink stained-glass windows and a gilded rose metal sign) and *Antiques and Curiosities* (a weathered two-story antique shop sandwiched between a cobbler and a bookbinder). ^gilded-rose
     
-- **The Heights**: Where wealthy residents and influential families live.
+- **The Heights**: Where wealthy residents and influential families live. ^luvel-the-heights
     
 - **The Stonewall**: The ordinary residential neighborhoods.
     
