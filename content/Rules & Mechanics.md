@@ -1,12 +1,14 @@
 ---
 publish: true
 created: 2026-10-30T16:47:23.368Z
-modified: 2026-12-08T22:17:54.610Z
+modified: 2026-12-15T13:51:53.867Z
 ---
 
 **Starting Level & Stats:** Level 1 start with Point Buy for stats.
 
-**Firearms:** Exist, but gunpowder is scarce in the wilderness and must be purchased or made. Crossbolts and arrows are more easily available.
+**Firearms & Ammunition:** Firearms exist, but gunpowder is scarce in the wilderness and must be purchased or made. Crossbows and arrows are more easily available.
+
+**Ammunition Tracking:** Mundane arrows and crossbow bolts are not tracked while in cities or well-supplied settlements, we will assume characters can easily restock at a shop. However, if the party enters a scarce, isolated, or survival situation, strict ammunition tracking may be enforced.
 
 **Languages:** Common, Dwarvish, Elvish, Halfling, Gnomish, Umberdark ([[The Umberdeep & Underground|Underground]]), Sylvan ([[The Six Realms|Everweald]]).
 

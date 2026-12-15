@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:14:32.250Z
-modified: 2026-12-09T15:37:35.992Z
+modified: 2026-12-15T14:37:58.048Z
 ---
 
 **Overview:** The official tinkers' guild of [[Haalan]], representing inventors, tinkers, engineers, clock makers, and artificers throughout the nation. Its most prominent chapters are located in [[Izedel]], [[Borgan]], and [[Silverstone]].
@@ -20,7 +20,7 @@ modified: 2026-12-09T15:37:35.992Z
 
 ## The Luvel Guildhall
 
-Located in the [[Luvel|Crossways]] of [[Luvel]], the local Guildhall is a sprawling three-story workshop of sandstone, dark timber, and reinforced iron. It is easily recognizable by its three brass exterior signs (a crossed hammer and drafting compass), a backwards-moving clock on the wall, and suspended catwalks. 
+Located in [[Luvel#^gilded-rose|The Crossways]] of [[Luvel]], the local Guildhall is a sprawling three-story workshop of sandstone, dark timber, and reinforced iron. It is easily recognizable by its three brass exterior signs (a crossed hammer and drafting compass), a backwards-moving clock on the wall, and suspended catwalks. 
 
 Entering the building requires navigating a rigid bureaucratic intake (Forms A through E) managed by an exhausted [[Character Ancestries & Origins|gnome]] receptionist. 
 

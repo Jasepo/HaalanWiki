@@ -1,16 +1,16 @@
 ---
 publish: true
 created: 2026-10-30T16:15:43.405Z
-modified: 2026-12-15T01:42:16.892Z
+modified: 2026-12-15T13:46:28.273Z
 ---
 
 **Overview:** The physical underworld beneath the surface. It is wet, dark, and dangerous. There is no royalty overlooking it, so people fend for themselves, living in small settlements closer to the surface for basic necessities.
 
-- **Inhabitants:** Drow, Duergar, and Svirfneblin (Umberdeep Elves, Dwarves, and Gnomes). Deep gnomes originate here and in [[Mount Kazan]]. Beyond monsters, the Umberdeep features hardened, self-reliant local communities and skilled subterranean warriors who know how to survive the harsh dark.
+- **Inhabitants:** Drow, Duergar, and Svirfneblin (Umberdeep Elves, Dwarves, and [[Character Ancestries & Origins|Gnomes]]). Deep gnomes originate here and in [[Mount Kazan]]. Beyond monsters, the Umberdeep features hardened, self-reliant local communities and skilled subterranean warriors who know how to survive the harsh dark.
 
 - **Culture:** Folks are used to dangerous lives. The Umberdark language is commonly spoken among underground communities. Monster hunter guilds thrive here.
 
-- **Black Mushroom Tea:** A potent, tar-black subterranean tea brewed from fungi native to the Umberdeep. While possessing negligible hallucinogenic properties when properly prepared, it is extraordinarily high in caffeine, emitting an earthy, mushroom-like aroma with sweet undertones of wild cherries. Favored by subterranean dwellers and heavy stimulant users.
+- **Black Mushroom Tea:** A potent, tar-black subterranean tea brewed from fungi native to the Umberdeep. While possessing negligible hallucinogenic properties when properly prepared, it is extraordinarily high in caffeine, emitting an earthy, mushroom-like aroma with sweet undertones of wild cherries. Favored by subterranean dwellers and [[Corben Wigglehand|heavy stimulant users]].
 
 ###### Subterranean Fauna
 - **Weeping Crawlers:** Sprawling, predatory monstrosities originating from the Umberdeep that migrate into ancient sewer networks and forgotten tunnels. They mimic the sounds of vulnerable humanoids (predominantly crying children) to lure surface dwellers into unlit kill zones. ^weeping-crawlers

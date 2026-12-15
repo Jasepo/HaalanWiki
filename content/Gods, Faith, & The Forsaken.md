@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:15:11.231Z
-modified: 2026-12-14T23:18:06.206Z
+modified: 2026-12-15T13:52:42.880Z
 ---
 
 **The Origin of Faith:** According to ancient traditions, Gods once lived physically in the Mortal World. Mortals eventually rejected the Gods' commands to fight their divine wars, made peace, and built civilizations. Those who chose worship were cast into the [[The Umberdeep & Underground|underground]].
@@ -32,7 +32,7 @@ Ancient historical tradition holds that prior to the retreat of the gods and the
 
 - **Azrathul (The King Beneath):** Embodies absolute control, domination, and the belief that freedom is a mistake. Followers believe peace requires unquestioning obedience to a single ruler, attracting tyrants and conquerors. Depicted as a massive orc king in black iron armor with a prison-bar crown, hidden face, and an immense scepter of absolute dominion. Ancient carvings show him seated above kneeling subjects.
 
-- **Velshara (The Mother of Worms):** Embodies decay, consumption, and inevitable corruption. Her followers teach that death and decomposition are the only truths, viewing resistance to disease or decay as a violation of fundamental order. Her forbidden worship has grown amid recent suffering. Visually described with long, thin fingers, rotten burial garments, and worms crawling through her hair and skin, yet bearing a strangely tender, maternal expression.
+- **Velshara (The Mother of Worms):** Embodies decay, consumption, and inevitable corruption. Her followers teach that death and decomposition are the only truths, viewing resistance to disease or decay as a violation of fundamental order. Her forbidden worship has grown amid recent suffering. Visually described with long, thin fingers, rotten burial garments, and worms crawling through her hair and skin, yet bearing a strangely tender, maternal expression. 
 
 - **Nhal (The Empty God):** The most poorly understood and least known of the Forsaken; accounts conflict and much of its history was deliberately erased following the god's defeat. Sculptures depict a robed humanoid figure with a deliberately damaged face. Scholars suspect it was added later and is not an original deity.
 
