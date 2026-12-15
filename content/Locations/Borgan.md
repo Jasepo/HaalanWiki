@@ -1,15 +1,17 @@
 ---
 publish: true
 created: 2026-10-30T16:12:27.408Z
-modified: 2026-12-08T22:31:45.401Z
+modified: 2026-12-15T02:18:53.830Z
 ---
 
-**Overview:** The political heart of [[Haalan]] and the seat of the Crown. It is the nation's largest city and remains the strongest center of government, wealth, and institutional power. Borgan suffered less during the long wars and emerged as the strongest city.
+**Overview:** The political heart of [[Haalan]] and the seat of the Crown. It is the nation's largest city and remains the strongest center of government, wealth, and institutional power. Having suffered far less devastation during the Thousand Year War than the border territories, Borgan emerged as the preeminent seat of authority within the Unity.
 
-- **Magic & Culture:** Home to the most prestigious university for higher learning in all schools of magic (though expensive). Borgan is traditional, looking toward the interior of [[Haalan]] and its institutional authority.
+- **Magic & Culture:** Home to the most prestigious academic institution in all of Haalan. Culturally conservative and traditional, Borgan looks inward toward the interior of [[Haalan]], prioritizing bureaucracy, statecraft, and historical institutional authority.
 
-- **Institutions:** Home of the **[[Grand Arcanum]]**, a massive university of higher magical learning.
+- **Institutions:** Home of the **[[Grand Arcanum]]**, an immense and prestigious university of higher magical learning.
 
-- **Political Status:** Acts as the seat of the Crown and political center of the Unity. Following the death of the previous king and ascension of his young successor, Borgan faces growing political tension and ambition from regional powers.
+- **Political Status:** Functions as the seat of the Crown and the administrative capital of the Unity. Following the recent death of **King Rikdag Boleslaus II**, Borgan has been gripped by brewing civil tension, succession paranoia, and covert opposition from regional powers, most notably [[Mivolan]] and [[Izedel]].
 
-- **Military:** Royal Crown Guards wear distinct **crimson and gold** armor. The new monarch, King Lambert Boleslaus, took the throne at age 15 in a suspiciously rushed coronation; many view him as a puppet, and whispers in regional markets suggest covert factions are quietly pulling the strings in the capital.
+- **Monarchy & Succession:** The throne is currently held by the deceased monarch's young successor, 15-year-old **King Lambert Boleslaus**. Lambert assumed power in a suspiciously rushed coronation that fueled widespread rumors across the provinces. Regional consensus views the boy-king as an inexperienced figurehead or puppet, with intelligence suggesting court advisors (chiefly the faction known as the Seekers) are pulling the strings behind the throne.
+
+- **Military & Enforcement:** The Royal Crown Guards wear distinct, formal **crimson and gold** armor. Operating under mandates issued directly from the capital, these guards enforce Crown decrees, maintain checkpoints, and have recently been deployed into provincial hubs like [[Luvel]] to quietly secure assets of royal interest.
