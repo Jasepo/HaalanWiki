@@ -1,14 +1,14 @@
 ---
 publish: true
 created: 2026-10-30T16:15:11.231Z
-modified: 2026-12-07T20:39:26.314Z
+modified: 2026-12-15T15:51:48.837Z
 ---
 
 1. **The Mortal World:** Physical surface world of [[Haalan]] and surrounding areas.
 
 2. **The Everweald:** The fey realm of ancient magic, strange beauty, untamed nature, madness, and lack of balance.
 
-3. **The [[The Umberdeep & Underground|Umberdeep]]:** A vast subterranean physical world beneath the surface of [[Haalan]].
+3. **The Umberdeep:** A vast subterranean physical world beneath the surface of [[Haalan]].
 
 4. **The Infernal Reach:** Realm of fiends and demons.
 
