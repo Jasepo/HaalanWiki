@@ -2,7 +2,7 @@
 publish: true
 title: Haalan Campaign Wiki
 created: 2026-11-30T18:43:54.951Z
-modified: 2026-12-15T13:12:45.285Z
+modified: 2026-12-15T13:23:47.409Z
 ---
 
 
@@ -81,7 +81,7 @@ The six crowns that became one:
 *   **[[Belinda Potts]]** — Dwarven merchant, widow of Valdemar.
 *   **[[Valdemar Potts]]** — Retired halfling adventurer *(deceased)*.
 *   **[[Byron Rutgork]]** — Belinda's battle-scarred twin brother.
-*   **[[Kaldeer]]** — Operator of the *Broken Shillelagh* and pragmatic fence.
+*   **[[Kaldeer]]** — Dwarf operator of the *Broken Shillelagh* and pragmatic fence.
 *   **[[Professor Marchenko]]** — Firbolg artificer, ally to Corben, creator of Pip.
 *   **[[Yar Yuzul]]** — Elderly orc priest of the House of Open Pages.
 *   **[[Mistress Veyra]]** — Elusive scholar and recipient of the royal parcel.
