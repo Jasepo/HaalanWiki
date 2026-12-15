@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:21:40.362Z
-modified: 2026-12-14T23:43:41.054Z
+modified: 2026-12-15T01:25:25.739Z
 ---
 
 A [[Haalan|Haalani]] year contains 364 days, divided into 13 months of 28 days each. Every month therefore consists of exactly four seven-day weeks, giving the year exactly 52 weeks. The dates always fall on the same weekday, making a [[Haalan|Haalani]] calendar easy to understand. 
@@ -12,12 +12,12 @@ The [[Campaign Dashboard|campaign]] begins on **Sulday, the 7th of Vigus 275 A.W
 
 **Season:** Winter (early) · **Year:** 275 A.W.
 
-| Varday | Thaelday | Wisdary | Selday | Ravday | Tolday | Sulday |
-|:------:|:--------:|:-------:|:------:|:------:|:------:|:------:|
-| **1**<br>First Morning | 2 | 3 | 4 | 5 | 6 | **7**<br>Valdemar's Funeral |
-| **8**<br>Current | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
+|         Varday         | Thaelday | Wisday | Selday | Ravday | Tolday |           Sulday            |
+| :--------------------: | :------: | :----: | :----: | :----: | :----: | :-------------------------: |
+| **1**<br>First Morning |    2     |   3    |   4    |   5    |   6    | **7**<br>Valdemar's Funeral |
+|    **8**<br>Current    |    9     |   10   |   11   |   12   |   13   |             14              |
+|           15           |    16    |   17   |   18   |   19   |   20   |             21              |
+|           22           |    23    |   24   |   25   |   26   |   27   |             28              |
 
 *How dates are spoken: "Sulday, the 7th of Vigus" or simply "Vigus 7".*
 

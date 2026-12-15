@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:13:08.488Z
-modified: 2026-12-15T01:18:18.332Z
+modified: 2026-12-15T01:28:03.566Z
 ---
 
 **Overview:** A vast coastal-desert region famous for commerce and its control of Balchur Pass, the great water route through the central mountains. Luvel is industrious, practical, and politically neutral.
@@ -12,7 +12,7 @@ modified: 2026-12-15T01:18:18.332Z
 >  
 > The Curlew Dunes Memory Gardens are rapidly expanding to accommodate the rising death toll. The contagious respiratory illness has overwhelmed local healing resources, driving significant growth in the forbidden worship of [[Gods, Faith, & The Forsaken|Velshara]].
 
-#### **Key Districts:**
+#### Key Districts:
 
 - **The Dustward:** Originally the portion of Luvel facing the open desert; poorer construction and blowing sand made it undesirable. Now synonymous with the city's poor quarter (the working-class neighborhoods, workshops, and modest businesses).
     
