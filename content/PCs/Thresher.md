@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-04T01:17:43.857Z
-modified: 2026-12-14T23:15:38.254Z
+modified: 2026-12-15T01:12:37.955Z
 ---
 
 ![[Images/Thresher Token.png]]
@@ -15,6 +15,6 @@ modified: 2026-12-14T23:15:38.254Z
 Carries a specialized firearm configured to transform into a silent, deployable hand crossbow. Maintains intimate contacts at [[Luvel#^gilded-rose|The Gilded Rose]] (the goblin sex worker [[Luvel#^gilded-rose|Nixie]]) and a history with the Tabaxi smuggler [[2026-11-13#^rys-npc|Rys]]. 
 
 - **Investigative Practice:** Works regular freelance investigative jobs out of *The Broken Shillelagh*, tracking unfaithful spouses, recovering missing heirlooms, and locating missing pets.
-- **Habits & Routines:** Regular patron of [[Locations/The Full Barrel|The Full Barrel]] (visiting roughly biweekly for breakfast skillets and daytime mimosas). Familiar acquaintance of the waitress [[NPCs/Tiff|Tiff]].
-- **Active Leads:** Holds a discreet contract directing him to 14 Rosewater Lane in [[Locations/Luvel#The Heights|The Heights]] to recover a private possession for an anonymous female client.
-- **Inventory Acquired:** 1 light crossbow and ammunition, 1 shortsword, 3 bottles of cheap rum, 1 bottle of fine wine, and an enchanted silver raven figurine taken from *Antiques and Curiosities*.
+- **Habits & Routines:** Regular patron of [[Luvel#^the-full-barrel|The Full Barrel]] (visiting roughly biweekly for breakfast skillets and daytime mimosas). Familiar acquaintance of the waitress [[2026-12-11#^npc-tiff|Tiff]].
+- **Active Leads:** Holds a discreet contract directing him to 14 Rosewater Lane in [[Luvel#^luvel-the-heights|The Heights]] to recover a private possession for an anonymous female client.
+- **Inventory Acquired:** 1 light crossbow and ammunition, 1 shortsword, 3 bottles of cheap rum, 1 bottle of fine wine, and an enchanted silver raven figurine taken from [[Luvel#^gilded-rose|*Antiques and Curiosities*]].

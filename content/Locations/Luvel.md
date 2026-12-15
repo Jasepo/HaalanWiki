@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:13:08.488Z
-modified: 2026-12-15T01:01:35.658Z
+modified: 2026-12-15T01:18:18.332Z
 ---
 
 **Overview:** A vast coastal-desert region famous for commerce and its control of Balchur Pass, the great water route through the central mountains. Luvel is industrious, practical, and politically neutral.
@@ -24,7 +24,7 @@ modified: 2026-12-15T01:01:35.658Z
     
 - **The Stonewall**: The ordinary residential neighborhoods.
     
-- **The Light Ward**: The government offices, ports, civic institutions, and educational facilities. It is home to _The House of Open Pages_, a modest three-story building marked by blue doors painted with an open book and rising sun. The building features ivy, window flower boxes, a courtyard (with a persistent pigeon problem), a public library, and dormitory cots.
+- **The Light Ward**: The government offices, ports, civic institutions, and educational facilities. It is home to _The House of Open Pages_, a modest three-story building marked by blue doors painted with an open book and rising sun. The building features ivy, window flower boxes, a courtyard (with a persistent pigeon problem), a public library, and dormitory cots. ^luvel-the-light-ward
 
 **Balchur Pass:** Major geographic mountain water route controlled by Luvel.
 
