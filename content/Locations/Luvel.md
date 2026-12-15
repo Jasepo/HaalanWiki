@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:13:08.488Z
-modified: 2026-12-14T23:14:51.792Z
+modified: 2026-12-15T00:51:00.381Z
 ---
 
 **Overview:** A vast coastal-desert region famous for commerce and its control of Balchur Pass, the great water route through the central mountains. Luvel is industrious, practical, and politically neutral.
@@ -46,11 +46,11 @@ modified: 2026-12-14T23:14:51.792Z
 
 ###### Commercial & Residential Additions
 
-- **The Full Barrel:** A breakfast and brunch tavern situated near the commercial avenues. The eccentric proprietor constructs all furnishings—including tables, seating, and tableware—from repurposed barrels. Employs [[NPCs/Tiff|Tiff]], a chatty tiefling waitress. Closes daily at 2:00 PM. Frequented biweekly by [[PCs/Thresher|Thresher]].
+- **The Full Barrel:** A breakfast and brunch tavern situated near the commercial avenues. The eccentric proprietor constructs all furnishings—including tables, seating, and tableware—from repurposed barrels. Employs [[2026-12-11#^npc-tiff|Tiff]], a chatty tiefling waitress. Closes daily at 2:00 PM. Frequented biweekly by [[PCs/Thresher|Thresher]]. ^the-full-barrel
 - **14 Rosewater Lane:** An upscale private estate located within **The Heights**, cited as the residence of an anonymous noblewoman seeking private investigation services.
 
 ###### The Subterranean Sewers
-An expansive network of ancient sandstone channels beneath Luvel predating modern surface construction. Prone to flooding and inhabited by independent bandit crews operating toll gates. Crumbling side passages breach into uncharted depths, occasionally allowing [[The Umberdeep & Underground|Umberdeep]] fauna—such as predatory Weeping Crawlers and mutated giant frogs—to surface. Houses fortified safehouses, including the hideout used by [[NPCs/Mistress Veyra|Mara Veyra]].
+An expansive network of ancient sandstone channels beneath Luvel predating modern surface construction. Prone to flooding and inhabited by independent bandit crews operating toll gates. Crumbling side passages breach into uncharted depths, occasionally allowing [[The Umberdeep & Underground|Umberdeep]] fauna—such as predatory Weeping Crawlers and mutated giant frogs—to surface. Houses fortified safehouses, including the hideout used by [[NPCs/Mistress Veyra|Mara Veyra]]. ^luvel-sewers
 
 #### Economy & Exports
 

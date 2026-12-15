@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:15:43.405Z
-modified: 2026-12-14T23:16:50.399Z
+modified: 2026-12-15T00:48:47.929Z
 ---
 
 **Overview:** The physical underworld beneath the surface. It is wet, dark, and dangerous. There is no royalty overlooking it, so people fend for themselves, living in small settlements closer to the surface for basic necessities.
@@ -16,7 +16,7 @@ modified: 2026-12-14T23:16:50.399Z
 - **Weeping Crawlers:** Sprawling, predatory monstrosities originating from the Umberdeep that migrate into ancient sewer networks and forgotten tunnels. They mimic the sounds of vulnerable humanoids—predominantly crying children—to lure surface dwellers into unlit kill zones.
 
 ###### Regional Landmarks
-- **Great Fang Lake:** An unfathomably deep northern lake whose bottom trenches are rumored to link directly into the Umberdeep. Bandit folklore and underworld legends identify it as the probable resting place of the ancient vault sealed by the Six Gods.
+- **Great Fang Lake:** An unfathomably deep northern lake whose bottom trenches are rumored to link directly into the Umberdeep. Bandit folklore and underworld legends identify it as the probable resting place of the ancient vault sealed by the Six Gods. ^great-fang-lake
 
 #### Entrances & Accessibility
 
