@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T16:13:08.488Z
-modified: 2026-12-22T22:54:25.254Z
+modified: 2026-12-22T23:23:03.430Z
 ---
 
 **Overview:** A vast coastal-desert region famous for commerce and its control of Balchur Pass, the great water route through the central mountains. Luvel is industrious, practical, and politically neutral.
@@ -20,11 +20,11 @@ modified: 2026-12-22T22:54:25.254Z
     
 - **The Crossways:** The market and commercial district featuring the massive Sunmarket shopping center in the middle, bordering the wealthier neighborhoods of [[Luvel#^luvel-the-heights|The Heights]] with rows of shops, factories, and warehouses. Most merchants live here, including [[Belinda Potts]], and [[The Brasswright Guild]] is located here, where [[Professor Marchenko]] resides. Notable businesses include *The Gilded Rose* (an upscale brothel/lounge featuring pink stained-glass windows and a gilded rose metal sign), *Antiques and Curiosities* (a weathered two-story antique shop sandwiched between a cobbler and a bookbinder), a marketplace barbershop run by a fancy elderly elven woman, an *Arts and Crafts* hobby store (stocking oil-based paints and charcoal), and outdoor awning stalls (including tourist stands and an orc-operated fruit stall) beneath warehouse rooftops used by workers after hours. As of the evening of [[Calendar, Time, & Holidays|Vigus 8th, 275 A.W]]., Royal Guards are actively investigating a market alleyway following the deaths of four [[K.D.]]-hired bandits. ^gilded-rose
     
-- **The Heights**: Where wealthy residents and influential families live. ^luvel-the-heights
+- **The Heights**: Where wealthy residents and influential families live. Residence of [[2026-12-18#^npc-eleanor|Eleanor Ashcombe]]. ^luvel-the-heights
     
 - **The Stonewall**: The ordinary residential neighborhoods. Residence of [[2026-12-18#^npc-izzy|Izzy]], [[2026-12-18#^npc-eleanor|Eleanor Ashcombe]]'s housekeeper.
     
-- **The Light Ward**: The government offices, ports, civic institutions, and educational facilities. It is home to _The House of Open Pages_, a modest three-story building marked by blue doors painted with an open book and rising sun. The building features ivy, window flower boxes, a courtyard (with a persistent pigeon problem), a public library, and dormitory cots, all spoons were recently stolen from the kitchen by a **Valkruung**. ^luvel-the-light-ward
+- **The Light Ward**: The government offices, ports, civic institutions, and educational facilities. It is home to _The House of Open Pages_, a modest three-story building marked by blue doors painted with an open book and rising sun. The building features ivy, window flower boxes, a courtyard (with a persistent pigeon problem), a public library, and dormitory cots. All spoons were recently stolen from the kitchen by a **Valkruung**. ^luvel-the-light-ward
 
 **Balchur Pass:** Major geographic mountain water route controlled by Luvel.
 

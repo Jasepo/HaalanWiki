@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-04T01:17:43.857Z
-modified: 2026-12-22T22:48:29.243Z
+modified: 2026-12-22T23:18:32.330Z
 ---
 
 ![[Images/Thresher Token.png]]
@@ -18,5 +18,3 @@ Carries a specialized firearm configured to transform into a silent, deployable 
 
 - **Investigative Practice:** Works regular freelance investigative jobs out of _[[Luvel#^luvel-the-shallows|Broken Shillelagh]]_, tracking unfaithful spouses, recovering missing heirlooms, and locating missing pets.
 - **Habits & Routines:** Regular patron of [[Luvel#^the-full-barrel|The Full Barrel]] (visiting roughly biweekly for breakfast skillets and daytime mimosas). Familiar acquaintance of the waitress [[2026-12-11#^npc-tiff|Tiff]].
-- **Active Leads:** Holds a discreet contract directing him to 14 Rosewater Lane in [[Luvel#^luvel-the-heights|The Heights]] to recover a private possession for an anonymous female client.
-- **Inventory Acquired:** 1 light crossbow and ammunition, 1 shortsword, 3 bottles of cheap rum, 1 bottle of fine wine, and an enchanted silver raven figurine taken from [[Luvel#^gilded-rose|*Antiques and Curiosities*]].

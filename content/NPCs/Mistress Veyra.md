@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-10T22:42:33.480Z
-modified: 2026-12-15T15:07:19.801Z
+modified: 2026-12-22T23:19:39.660Z
 ---
 
 **Overview:** An elusive scholar or authenticator residing in [[Luvel]]. The recipient named on the dying royal messenger’s parcel, tasked by King [[Borgan|Lambert]] with discreetly verifying an ancient relic before the next full moon.
@@ -14,8 +14,6 @@ modified: 2026-12-15T15:07:19.801Z
 > - **Marcus Veyra:** A shipping merchant at the Luvel docks. *(Lead provided by [[Professor Marchenko]]).*
 > - **Mara Veyra:** Owner of Antiques and Curiosities. *(Lead provided by Nixie at [[Luvel#^gilded-rose|The Gilded Rose]]).*
 > - **Mirabel Veyra:** A retired Grand Arcanum scholar. *(Lead provided by Nixie at [[Luvel#^gilded-rose|The Gilded Rose]]).*
-> 
-> It is currently unknown which of these candidates is the true intended recipient of the royal parcel, or if they are all connected to the mystery.
 
 ### Status & Revelation (Varday, 8th of Vigus, 275 A.W.)
 - **Identity Confirmed:** Mara Veyra, proprietor of [[Luvel#^gilded-rose|Antiques and Curiosities]], was authenticated as the intended recipient of the royal courier's parcel.
