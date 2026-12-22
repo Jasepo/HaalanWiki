@@ -2,7 +2,7 @@
 publish: true
 title: Haalan Campaign Wiki
 created: 2026-11-30T18:43:54.951Z
-modified: 2026-12-15T13:23:47.409Z
+modified: 2026-12-22T22:37:36.727Z
 ---
 
 
@@ -94,6 +94,7 @@ The six crowns that became one:
 *   **[[2026-11-06]]** — Session 1: Valdemar's funeral, the Sunmarket, and the royal parcel.
 *   **[[2026-11-13]]** — Session 2: The Brasswright Guild, the bottomless pit, and the Antique Shop Heist.
 *   **[[2026-12-11]]** — Session 3: The Luvel Sewers, Mara's sanctuary, and the Vault of the Gods.
+*   **[[2026-12-18]]** — Session 4: The Rosewater Lane case, the Crossways ambush, and the Valkruung traps.
 
 ---
 
