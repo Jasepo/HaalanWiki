@@ -1,13 +1,13 @@
 ---
 publish: true
 created: 2026-10-30T15:56:57.040Z
-modified: 2026-12-15T01:24:49.929Z
+modified: 2026-12-22T22:08:01.045Z
 ---
 
 ![[Images/Corben Wigglehand Token.png]]
 
 
-Corben was a promising inventor in [[Izedel]]. At the grand Inventor’s Fair, he presented a four-legged mechanical horse. But his experimental arcane cores were sabotaged, causing a catastrophic explosion that killed a visiting [[Borgan]] diplomat. Falsely branded an assassin, Corben fled to the remote town of [[Izedel|Frostfall]] to hide with his uncle. When Crown spies tracked him there, the terrified [[Izedel|Frostfall]] town council banished Corben to protect the town from royal retribution. He left to keep them safe, planning to head toward the capital of [[Borgan]] to find the real killer and gather the rare materials he needs to build a new, safer mechanical mount.
+Corben was a promising inventor in [[Izedel]]. At the grand Inventor’s Fair on [[Calendar, Time, & Holidays|Galus 4th]], he presented a four-legged mechanical horse. But his experimental arcane cores were sabotaged, causing a catastrophic explosion that killed a visiting [[Borgan]] diplomat. Falsely branded an assassin, Corben fled to the remote town of [[Izedel|Frostfall]] to hide with his uncle. When Crown spies tracked him there, the terrified [[Izedel|Frostfall]] town council banished Corben to protect the town from royal retribution. He left to keep them safe, planning to head toward the capital of [[Borgan]] to find the real killer and gather the rare materials he needs to build a new, safer mechanical mount.
 
 ## Goals:
 
