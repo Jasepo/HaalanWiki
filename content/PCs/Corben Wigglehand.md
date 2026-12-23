@@ -1,13 +1,66 @@
 ---
 publish: true
 created: 2026-10-30T15:56:57.040Z
-modified: 2026-12-22T22:08:01.045Z
+modified: 2026-12-23T16:16:59.639Z
 ---
 
-![[Images/Corben Wigglehand Token.png]]
+![[Images/Batched Tokens/Corben Wigglehand Token Clean Shaven.png]]
 
 
 Corben was a promising inventor in [[Izedel]]. At the grand Inventor’s Fair on [[Calendar, Time, & Holidays|Galus 4th]], he presented a four-legged mechanical horse. But his experimental arcane cores were sabotaged, causing a catastrophic explosion that killed a visiting [[Borgan]] diplomat. Falsely branded an assassin, Corben fled to the remote town of [[Izedel|Frostfall]] to hide with his uncle. When Crown spies tracked him there, the terrified [[Izedel|Frostfall]] town council banished Corben to protect the town from royal retribution. He left to keep them safe, planning to head toward the capital of [[Borgan]] to find the real killer and gather the rare materials he needs to build a new, safer mechanical mount.
+
+
+> [!example]- The Many Faces of Corben / Cornelius Vargas (Disguise Gallery — Click to open)
+>
+> *A field guide to Corben Wigglehand's rotating disguises, barber experiments, and attempts to look like a respectable citizen while on the run.*
+>
+> ### 1. The Cornelius Vargas Standard (Split Mustache, Soul Patch & Stubble)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Javier Escuella.png]]
+> *The signature look: parted painter's-brush mustache, centered soul patch, and three-day stubble. Refined, rugged, and dangerously charming—Corben's go-to alias face.*
+>
+> ### 2. The Clean Slate (Clean-Shaven)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Clean Shaven.png]]
+> *Emergency look after the Crossways barbershop incident and bandit ambush. Younger, sharper, and entirely too exposed—Corben hates how much dirt can now reach his bare chin.*
+>
+> ### 3. The Caballero (Dali Mustache & Soul Patch)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Dali Mustache + Soul Patch.png]]
+> *Waxed handlebar mustache with curled tips and a neat soul patch, cheeks completely smooth. For when Cornelius needs to charm a wealthy widow or appraise a gemstone with theatrical flair.*
+>
+> ### 4. The Low-Profile Traveler (Stubble & Pencil Mustache)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Disguised Stubble + Pencil Mustache.png]]
+> *Even, short dark stubble and a thin pencil mustache. Designed to blend into market crowds and alleyways without looking like a wanted fugitive.*
+>
+> ### 5. The Undercover Appraiser (Bowler Hat & Stubble)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Javier Escuella Bowler hat.png]]
+> *Full Cornelius Vargas mode: dark matte bowler hat pulled just low enough, understated mustache and stubble. Maximum anonymity for walking through The Heights and House of Open Pages.*
+>
+> ### 6. The Sly Merchant (Van Dyke)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Van Dyke.png]]
+> *A sharp, pared-down mustache look with minimal chin hair. Quiet, clean, and ideal for haggling over prices or lying to City Watch constables.*
+>
+> ### 7. The Eccentric Antiquarian (Mutton Chops)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Mutton Chops.png]]
+> *Thick, combed sideburns along the jawline with a bare chin and upper lip. Screams "eccentric antique dealer who knows where the cursed relics are buried."*
+>
+> ### 8. The Seneca (Sculpted Victorian Beard)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Seneca Beard.png]]
+> *The infamous Izedel barbershop masterpiece: geometric cheek lines, curled mustache, and dense sculpted beard. A work of art—retired immediately after four bandits followed him through Crossways.*
+>
+> ### 9. The Respectable Tradesman (Short Boxed Beard)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Short Boxed Beard.png]]
+> *Short, dense, square-cut beard that broadens his jawline. Makes him look like a solid, boring guild artisan with nothing to hide.*
+>
+> ### 10. The Master Horologist (Anchor Beard)
+> ![[Images/Batched Tokens/Corben Wigglehand Token Anchor Beard.png]]
+> *Curled mustache connected to a pointed chin beard with clean cheeks. The classic "genius clockmaker" silhouette—dignified, stern, and precise.*
+>
+> ### 11. The Default / Original Look
+> ![[Images/Corben Wigglehand Token.png]]
+> *Where it all began—the classic Corben token before the barbershop madness and Cornelius Vargas protocols.*
+>
+> ---
+> *Current active disguise: Cornelius Vargas (The Clean Slate (Clean-Shaven) when outdoors in The Heights).*
+
 
 ## Goals:
 
