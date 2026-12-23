@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-30T15:56:57.040Z
-modified: 2026-12-23T16:16:59.639Z
+modified: 2026-12-23T17:19:11.699Z
 ---
 
 ![[Images/Batched Tokens/Corben Wigglehand Token Clean Shaven.png]]
@@ -194,6 +194,7 @@ The Sage background grants the following, plus **8 gp**:
 
 > [!success] Final Gold
 > 8 gp (Artificer remainder) + 8 gp (Sage) = **16 gp total**
+> **Current Gold:** 83 gp, 9 sp (after [[2026-12-11|Session 4]])
 
 ### Spells & Cantrips
 
